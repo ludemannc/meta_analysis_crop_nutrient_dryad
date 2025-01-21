@@ -32,7 +32,7 @@ df <- read_excel("data/raw/Summary_statistics_data_from_articles21012025.xlsx",
 df_meta <- as.data.frame(df_meta<- read_excel("data/raw/Summary_statistics_data_from_articles21012025.xlsx", 
                      sheet = "Metadata list", range = "c35:g514"))
 
-#Tidy data frames----+++++++
+#Tidy data frames----
 #df----
 #Select only rows of interest by deleting extraneous rows. 
 df <- df[-c(1),-c(1) ]
