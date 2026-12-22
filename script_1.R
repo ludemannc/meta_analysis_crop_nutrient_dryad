@@ -8,6 +8,8 @@
 #The following people helped convert data into the excel file include: 
 #Joost Krooshof, Bert Rijk, Tobias Bader, Victoria Miles-Hildago, Emil Löwik, Marloes van Loon and Cameron Ludemann.
 
+#To commit large files you need to install Git Large File Storage which is explained at: https://youtu.be/fctmfKcc_Fs
+
 #This script was written in R version 4.1.0 with a 64-bit computer.
 
 #Libraries----
