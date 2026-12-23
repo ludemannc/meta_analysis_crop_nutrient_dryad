@@ -25,7 +25,7 @@ library(libr)#For meta-data descriptions and dictionary
 options(scipen = 999)
 
 #Read files----
-df <- read_excel("data/raw/Summary_statistics_data_from_articles21122026.xlsx", 
+df <- read_excel("data/raw/Summary_statistics_data_from_articles23122026.xlsx", 
                       col_names = TRUE,
                       sheet = "Combined data",
                       skip = 5,
@@ -33,7 +33,7 @@ df <- read_excel("data/raw/Summary_statistics_data_from_articles21122026.xlsx",
 #, 
 #range = cell_cols("A:RL")
 
-df_meta <- as.data.frame(df_meta<- read_excel("data/raw/Summary_statistics_data_from_articles21122026.xlsx", 
+df_meta <- as.data.frame(df_meta<- read_excel("data/raw/Summary_statistics_data_from_articles23122026.xlsx", 
                      sheet = "Metadata list", range = "c35:g514"))
 
 #Tidy data frames----
